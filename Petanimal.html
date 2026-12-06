@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4b400">
+  <meta name="description" content="Caring veterinary services, expert advice and wellness products for the pets you love.">
+  <title>PetCare | Veterinary Clinic & Wellness</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="petcare.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="topbar">
+      <div class="container topbar-inner">
+        <span>Here for every paw, every day</span>
+        <a href="tel:+10001234567">Call our care team: (000) 123-4567</a>
+      </div>
+    </div>
+    <div class="container nav-wrap">
+      <a class="brand" href="#home" aria-label="PetCare home">
+        <img src="images/logo.png" alt="">
+        <span>pet<span>care</span><small>VETERINARY & WELLNESS</small></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="main-nav" id="primary-nav" aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#about">About us</a>
+        <a href="#services">Services</a>
+        <a href="#products">Shop</a>
+        <a href="#team">Our team</a>
+        <a class="nav-cta" href="#contact">Book a visit</a>
+      </nav>
+      <form class="search-form" role="search">
+        <label class="sr-only" for="site-search">Search products</label>
+        <input id="site-search" type="search" placeholder="Search products">
+        <button type="submit" aria-label="Search">
+          <img src="images/search.jpg" alt="">
+        </button>
+      </form>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">Good health. Happy pets.</p>
+          <h1>Because they’re<br>family, too.</h1>
+          <p>Thoughtful veterinary care, trusted advice and a little extra love for your best friend.</p>
+          <div class="hero-actions">
+            <a class="button button-dark" href="#contact">Book an appointment <span aria-hidden="true">→</span></a>
+            <a class="button button-text" href="#services">Explore our care</a>
+          </div>
+          <div class="hero-note"><span class="star" aria-hidden="true">✦</span> Gentle care for every stage of life</div>
+        </div>
+        <div class="hero-image">
+          <img src="images/blackonce.jpg" alt="A happy dog ready for a veterinary checkup">
+          <div class="hero-sticker"><strong>Care</strong><span>that feels<br>like family</span></div>
+        </div>
+      </div>
+      <div class="hero-shape" aria-hidden="true"></div>
+    </section>
+
+    <section class="intro section" id="about">
+      <div class="container intro-grid">
+        <div class="intro-image">
+          <img src="images/love.jpg" alt="Veterinarian caring for a beloved pet">
+          <span class="image-caption">A little kindness goes a long way.</span>
+        </div>
+        <div class="intro-copy">
+          <p class="eyebrow">A better kind of vet visit</p>
+          <h2>Care that starts<br>with compassion.</h2>
+          <p>We believe every animal deserves patient, personal care. Our friendly team takes time to listen, answer your questions and help your pet feel at home.</p>
+          <a class="button button-outline" href="#team">Meet your care team <span aria-hidden="true">→</span></a>
+          <div class="trust-note"><span aria-hidden="true">✓</span> Trusted care for pets and their people</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="services section" id="services">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">How we can help</p>
+          <h2>Wellness for every wag and whisker.</h2>
+          <p>From the first checkup to lifelong support, we’re here for all of it.</p>
+        </div>
+        <div class="service-grid">
+          <article class="service-card">
+            <div class="service-icon"><img src="images/t1.png" alt=""></div>
+            <h3>Routine checkups</h3>
+            <p>Preventive care and regular wellness visits to keep little companions feeling their best.</p>
+            <a href="#contact">Learn more <span aria-hidden="true">→</span></a>
+          </article>
+          <article class="service-card">
+            <div class="service-icon"><img src="images/t2.png" alt=""></div>
+            <h3>Expert treatment</h3>
+            <p>Thoughtful diagnosis and personalized treatment plans from a team that truly cares.</p>
+            <a href="#contact">Learn more <span aria-hidden="true">→</span></a>
+          </article>
+          <article class="service-card">
+            <div class="service-icon"><img src="images/t3.png" alt=""></div>
+            <h3>Dental health</h3>
+            <p>Gentle dental exams and care to help protect your pet’s comfort and wellbeing.</p>
+            <a href="#contact">Learn more <span aria-hidden="true">→</span></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="care-feature section">
+      <div class="container feature-grid">
+        <div class="feature-photo"><img src="images/ear.png" alt="A veterinarian examining a pet"></div>
+        <div class="feature-copy">
+          <p class="eyebrow">Here when you need us</p>
+          <h2>Experienced hands.<br>Kind hearts.</h2>
+          <p>From everyday questions to those moments when you need a little extra support, you can count on us for clear advice and caring attention.</p>
+          <a class="button button-dark" href="#contact">Talk to our team <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="products section" id="products">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Good things for good pets</p>
+          <h2>Everyday favourites.</h2>
+          <p>Hand-picked essentials to support their health, comfort and happiness.</p>
+        </div>
+        <div class="product-grid">
+          <article class="product-card" data-name="Happy Paws Wellness">
+            <a class="product-photo" href="#contact"><img src="images/D1.png" alt="Happy Paws pet wellness product"></a>
+            <div class="product-info"><div><p class="product-category">Daily wellness</p><h3>Happy Paws Wellness</h3></div><strong>$30</strong></div>
+            <button class="add-to-cart" type="button" data-product="Happy Paws Wellness">Add to basket <span aria-hidden="true">+</span></button>
+          </article>
+          <article class="product-card" data-name="Gentle Care Essentials">
+            <a class="product-photo" href="#contact"><img src="images/D2.png" alt="Gentle Care pet essentials"></a>
+            <div class="product-info"><div><p class="product-category">Pet essentials</p><h3>Gentle Care Essentials</h3></div><strong>$30</strong></div>
+            <button class="add-to-cart" type="button" data-product="Gentle Care Essentials">Add to basket <span aria-hidden="true">+</span></button>
+          </article>
+          <article class="product-card" data-name="Healthy Start Kit">
+            <a class="product-photo" href="#contact"><img src="images/D3.png" alt="Healthy Start pet care kit"></a>
+            <div class="product-info"><div><p class="product-category">Vet recommended</p><h3>Healthy Start Kit</h3></div><strong>$30</strong></div>
+            <button class="add-to-cart" type="button" data-product="Healthy Start Kit">Add to basket <span aria-hidden="true">+</span></button>
+          </article>
+        </div>
+        <p class="search-feedback" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <section class="team section" id="team">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">People who care</p>
+          <h2>Meet your VetCare team.</h2>
+          <p>Experienced professionals, united by a love for animals.</p>
+        </div>
+        <div class="team-grid">
+          <article class="team-card">
+            <img class="team-photo" src="images/LADY1.png" alt="Jennifer Mullen, veterinarian">
+            <h3>Jennifer Mullen</h3><p>Veterinarian</p>
+            <div class="social-links" aria-label="Jennifer Mullen social links">
+              <a href="#contact" aria-label="Facebook"><img src="images/Facebook.png" alt=""></a>
+              <a href="#contact" aria-label="Instagram"><img src="images/Instagram.png" alt=""></a>
+              <a href="#contact" aria-label="WhatsApp"><img src="images/WhatsApp.png" alt=""></a>
+              <a href="#contact" aria-label="Twitter"><img src="images/Twitter.png" alt=""></a>
+            </div>
+          </article>
+          <article class="team-card">
+            <img class="team-photo" src="images/LADY2.png" alt="Sheeren Collins, veterinary administrator">
+            <h3>Sheeren Collins</h3><p>Administration</p>
+            <div class="social-links" aria-label="Sheeren Collins social links">
+              <a href="#contact" aria-label="Facebook"><img src="images/Facebook.png" alt=""></a>
+              <a href="#contact" aria-label="Instagram"><img src="images/Instagram.png" alt=""></a>
+              <a href="#contact" aria-label="WhatsApp"><img src="images/WhatsApp.png" alt=""></a>
+              <a href="#contact" aria-label="Twitter"><img src="images/Twitter.png" alt=""></a>
+            </div>
+          </article>
+          <article class="team-card">
+            <img class="team-photo" src="images/LADY3.png" alt="Jennifer Mullen, veterinary care team">
+            <h3>Jennifer Mullen</h3><p>Veterinary care</p>
+            <div class="social-links" aria-label="Jennifer Mullen social links">
+              <a href="#contact" aria-label="Facebook"><img src="images/Facebook.png" alt=""></a>
+              <a href="#contact" aria-label="Instagram"><img src="images/Instagram.png" alt=""></a>
+              <a href="#contact" aria-label="WhatsApp"><img src="images/WhatsApp.png" alt=""></a>
+              <a href="#contact" aria-label="Twitter"><img src="images/Twitter.png" alt=""></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="stats-banner" aria-label="Our care promise">
+      <div class="stats-overlay"></div>
+      <div class="container stats-grid">
+        <div><span class="stat-icon" aria-hidden="true">♡</span><strong data-count="347">0</strong><span>Happy clients</span></div>
+        <div><span class="stat-icon" aria-hidden="true">✚</span><strong data-count="453">0</strong><span>Healthy pets</span></div>
+        <div><span class="stat-icon" aria-hidden="true">♧</span><strong data-count="547">0</strong><span>Kind people</span></div>
+        <div><span class="stat-icon" aria-hidden="true">✦</span><strong data-count="645">0</strong><span>Years of caring</span></div>
+      </div>
+    </section>
+
+    <section class="blog section">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Notes from the clinic</p>
+          <h2>Good reads for pet people.</h2>
+          <p>Helpful tips and little reminders for a happier, healthier life together.</p>
+        </div>
+        <div class="blog-grid">
+          <article class="blog-card">
+            <a class="blog-photo" href="#contact"><img src="images/R1.png" alt="Veterinarian giving a dog a health check"></a>
+            <div class="blog-content"><p class="blog-date">PET WELLNESS · FEB 10, 2026</p><h3>As a veterinarian and lover of animals</h3><p>Simple ways to make routine care a positive part of your pet’s life.</p><a href="#contact">Read the story <span aria-hidden="true">→</span></a></div>
+          </article>
+          <article class="blog-card">
+            <a class="blog-photo" href="#contact"><img src="images/R2.png" alt="A pet enjoying time with its family"></a>
+            <div class="blog-content"><p class="blog-date">EVERYDAY CARE · FEB 10, 2026</p><h3>Small habits, happier pets</h3><p>Thoughtful everyday routines can make a big difference to their wellbeing.</p><a href="#contact">Read the story <span aria-hidden="true">→</span></a></div>
+          </article>
+          <article class="blog-card">
+            <a class="blog-photo" href="#contact"><img src="images/R3.png" alt="A pet receiving caring attention"></a>
+            <div class="blog-content"><p class="blog-date">FROM OUR TEAM · FEB 10, 2026</p><h3>Getting ready for your first visit</h3><p>What to expect and how to help your companion feel more at ease.</p><a href="#contact">Read the story <span aria-hidden="true">→</span></a></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="newsletter section" id="contact">
+      <div class="container newsletter-inner">
+        <div><p class="eyebrow">Let’s keep in touch</p><h2>Care tips, straight to your inbox.</h2><p>Get occasional pet wellness advice and clinic updates from our team.</p></div>
+        <form class="newsletter-form">
+          <label class="sr-only" for="newsletter-email">Your email address</label>
+          <input id="newsletter-email" type="email" placeholder="Your email address" required>
+          <button type="submit" aria-label="Subscribe to updates"><img src="images/send.png" alt=""></button>
+          <p class="newsletter-message" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-about">
+        <a class="brand footer-brand" href="#home"><img src="images/logo.png" alt=""><span>pet<span>care</span><small>VETERINARY & WELLNESS</small></span></a>
+        <p>Good health and happy tails start with a little care. We’re here for pets and the people who love them.</p>
+        <div class="social-links footer-socials">
+          <a href="#contact" aria-label="Facebook"><img src="images/Facebook.png" alt=""></a>
+          <a href="#contact" aria-label="Instagram"><img src="images/Instagram.png" alt=""></a>
+          <a href="#contact" aria-label="WhatsApp"><img src="images/WhatsApp.png" alt=""></a>
+          <a href="#contact" aria-label="Twitter"><img src="images/Twitter.png" alt=""></a>
+        </div>
+      </div>
+      <div><h2>About</h2><a href="#about">Our story</a><a href="#team">Our team</a><a href="#contact">Terms & conditions</a><a href="#contact">Privacy policy</a></div>
+      <div><h2>Services</h2><a href="#services">Routine checkups</a><a href="#services">Expert treatment</a><a href="#services">Dental care</a><a href="#products">Shop essentials</a></div>
+      <div class="footer-subscribe"><h2>Stay in the loop</h2><p>Get thoughtful pet care tips and clinic news.</p><a class="button button-yellow" href="#contact">Contact our team <span aria-hidden="true">→</span></a></div>
+    </div>
+    <div class="container footer-bottom"><span>© <span id="current-year">2026</span> PetCare Veterinary & Wellness. All rights reserved.</span><a href="#home">Back to top ↑</a></div>
+  </footer>
+
+  <div class="toast" role="status" aria-live="polite"></div>
+  <script src="petcare.js"></script>
+</body>
+</html>
